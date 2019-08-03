@@ -12,5 +12,5 @@ No absolutely free of cost
 
 4. **What is API key**
 
-API key is a key for your config of your not
+API key is a key for your config of your bot
 ***
